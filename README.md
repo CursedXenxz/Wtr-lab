@@ -6,21 +6,22 @@ A native Android reader app for [wtr-lab.com](https://wtr-lab.com) — read AI- 
 
 Get the latest APK from the [Releases](https://github.com/CursedXenxz/Wtr-lab/releases) page.
 
-**Latest release: v2.0.0**
-- File: `Wtr-lab-v2.0.0.apk` (10,201,590 bytes)
-- SHA-256: `a1f0b186406a9553065d36ef612f610815be395fdee24b587f57d1944099546b`
+**Latest release: v3.0.0**
+- File: `Wtr-lab-v3.0.0.apk` (12,299,261 bytes)
+- SHA-256: `4bd4aea5bbd055ce462395679a2ece731ce3ea385d686d02ff0ac18f76efd535`
 - Requires Android 7.0 or newer
 
 ## Features
 
-- **Home** — featured banner with "Read now", Continue Reading, daily Rankings, Latest Updates, and Trending / New / Popular shelves with real covers
-- **Browse** — the full wtr-lab.com catalog (100,000+ novels) with genre, sort and status filters, a 3-column cover grid, and real search
-- **Novel page** — cover header, views / rating / chapter stats and AI-unlock progress, expandable synopsis, genre and tag chips, full chapter list with locked and downloaded states
-- **Reader** — tap to show or hide the menus, brightness / font size / line height controls, five reading backgrounds (light, sepia, dark and more), chapter list drawer, and offline reading for downloaded chapters
+- **Library · Featured · Explore · Profile** — bottom navigation in the same order as the Webnovel app, with a cyan-to-indigo gradient brand
+- **Featured** — a block-style feed: search pill and genre chips, featured banner with "Read now", Continue Reading, Rankings, Latest Updates, a Weekly Featured cover grid, and Trending / New / Popular shelves with real covers
+- **Explore** — the full wtr-lab.com catalog (100,000+ novels) with genre, sort and status filters, a 3-column cover grid, real search, and Daily / Weekly / Monthly ranking lists
+- **Novel page** — cover header, views / rating / chapter stats and AI-unlock progress, expandable synopsis, genre and hashtag chips, full chapter list with locked and downloaded states
+- **Reader** — tap to show or hide the menus, then a sectioned settings sheet: chapter progress slider, brightness with follow-system option, night mode, seven reading theme sets, a font picker, and line height controls. **Scroll and Page reading modes**, tap zones and volume keys to turn pages, auto-scroll with speed control, a clock / battery / position footer, long-press a paragraph for more actions, and offline reading for downloaded chapters
 - **Listen mode (TTS)** — native text-to-speech with a floating control panel: tap any paragraph to start listening from there, the spoken paragraph stays highlighted, with previous / play / stop / next controls
 - **Library** — bookshelf with reading progress, bookmarks, history and a downloads manager, all stored on your device
 - **Term Replacer** — replace names and terms while you read, per novel or for all novels, like on the website
-- **Sign-in** — sign in with your wtr-lab account using the email sign-in link (Me tab) to load AI-translated chapters, with AI / Web+ / Web translation modes and automatic Web fallback
+- **Sign-in** — sign in with your wtr-lab account using the email sign-in link (Profile tab) to load AI-translated chapters, with AI / Web+ / Web translation modes and automatic Web fallback
 
 ## Notes
 
