@@ -6,9 +6,9 @@ A native Android reader app for [wtr-lab.com](https://wtr-lab.com) — read AI- 
 
 Get the latest APK from the [Releases](https://github.com/CursedXenxz/Wtr-lab/releases) page.
 
-**Latest release: v3.0.0**
-- File: `Wtr-lab-v3.0.0.apk` (12,299,261 bytes)
-- SHA-256: `4bd4aea5bbd055ce462395679a2ece731ce3ea385d686d02ff0ac18f76efd535`
+**Latest release: v3.1.0**
+- File: `Wtr-lab-v3.1.0.apk` (12,443,349 bytes)
+- SHA-256: `29a67231a761a8a9a14f98121c5b42c770e2914c21de467a3aa3218a9e1f4b9c`
 - Requires Android 7.0 or newer
 
 ## Features
