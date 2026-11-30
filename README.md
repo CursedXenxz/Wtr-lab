@@ -1,6 +1,6 @@
 # Wtr-lab
 
-A native Android reader app for [wtr-lab.com](https://wtr-lab.com) — read AI- and web-translated web novels in a clean, Webnovel-style app. No browser, no WebView: everything is a real native app.
+A native Android reader app for [wtr-lab.com](https://wtr-lab.com) — read AI- and web-translated novels in a clean, modern reader. No browser, no WebView: everything is a real native app.
 
 ## Download
 
@@ -13,7 +13,7 @@ Get the latest APK from the [Releases](https://github.com/CursedXenxz/Wtr-lab/re
 
 ## Features
 
-- **Library · Featured · Explore · Profile** — bottom navigation in the same order as the Webnovel app, with a cyan-to-indigo gradient brand
+- **Library · Featured · Explore · Profile** — bottom navigation with a cyan-to-indigo gradient brand
 - **Featured** — a block-style feed: search pill and genre chips, featured banner with "Read now", Continue Reading, Rankings, Latest Updates, a Weekly Featured cover grid, and Trending / New / Popular shelves with real covers
 - **Explore** — the full wtr-lab.com catalog (100,000+ novels) with genre, sort and status filters, a 3-column cover grid, real search, and Daily / Weekly / Monthly ranking lists
 - **Novel page** — cover header, views / rating / chapter stats and AI-unlock progress, expandable synopsis, genre and hashtag chips, full chapter list with locked and downloaded states
